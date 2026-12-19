@@ -14,6 +14,7 @@ Avant le code : **30 ans de terrain** dans le commerce, la gestion d'entreprise 
 
 | Projet | Description | Stack | Liens |
 |--------|-------------|-------|-------|
+| 🏗️ **Poselog** | Démo pour poseurs : suivi de chantier, devis, configurateur de cuisine, dictée des mesures et réserve par photo (données fictives, IA validée par l'humain) | Rails 8 · SQLite · API Anthropic · CI | [Code](https://github.com/Sarah-ABILA/poselog) |
 | 🛡️ **ExpiryGuard** | Suivi des dates de péremption anti-gaspi, installable comme une app | Rails 8 · Hotwire · PWA | [Code](https://github.com/Sarah-ABILA/expiryguard) |
 | 👶 **BabyLog** | App parentale avec chatbot IA — projet d'équipe, j'ai conçu le design et tout le front | Rails 8 · RubyLLM · Claude API | [Code](https://github.com/Sarah-ABILA/BabyLog) · [Vidéo](https://youtu.be/GDcfvlVaDjs) |
 | 🎯 **CareerClarity AI** | Coach de carrière IA — projet d'équipe, j'ai pris en charge le back-end | Rails 8 · RubyLLM · Claude API | [Code](https://github.com/Sarah-ABILA/CareerClarity_AI) |
